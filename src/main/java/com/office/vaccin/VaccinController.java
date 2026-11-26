@@ -46,7 +46,7 @@ public class VaccinController extends HttpServlet {
 			vaccinService = new VaccinService(new VaccinDao());
 			vaccinService.listup(request, response);
 		
-			nextPage = generateView("Registed_list");
+			nextPage = generateView("registed_list");
 			
 			break;
 			
